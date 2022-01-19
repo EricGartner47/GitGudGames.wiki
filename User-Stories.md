@@ -52,13 +52,13 @@
       * So that I can read and delete the game
 
 ***
-# Bookshelves 
-## Create Bookshelves
+# Shelves 
+## Create Shelves
 * As a logged-in user, I want to be able to create a new list
   * From the navigation bar
-    * I can click a button to create a new bookshelf
+    * I can click a button to create a new shelf
       * So that I can add a new bookshelf to my list of shelves
-## View Bookshelves
+## View Shelves
 * As a logged-in user, I want to be able to view my shelves
     * I can see all of the shelves
       * So that I can select a shelf and see its games
