@@ -18,9 +18,9 @@
 
 ![Game Page](https://github.com/EricGartner47/GitGudGames/blob/main/planning/game_page.png)
 
-#Shelf Page
+## Shelf Page
 
 ![Shelf Page](https://github.com/EricGartner47/GitGudGames/blob/main/planning/bookshelf.png)
 
-##Search Results Page
+## Search Results Page
 ![Search Results Page](https://github.com/EricGartner47/GitGudGames/blob/main/planning/Search_Results_page.png)
