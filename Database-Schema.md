@@ -29,6 +29,7 @@
 | title         | string        | not null                  |
 | rating        | integer       |                           |
 | genre         | string        |                           |
+| notes         | string        |                           |
 | completed     | Boolean       | not null, default false   |
 | shelf_id      | integer       | not null, FK              |
 | user_id       | integer       | not null, FK              |
